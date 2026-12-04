@@ -25,7 +25,6 @@ public class WindowSwitchDemo {
 
                 }
             }
-
             driver.switchTo().window(mainId);
             System.out.println("Back to main title: " + driver.getTitle());
         } finally {
